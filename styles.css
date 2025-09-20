@@ -1,0 +1,108 @@
+body {
+  background: linear-gradient(135deg, #0a0a23, #1a1a40);
+  font-family: "Trebuchet MS", sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+#game {
+  position: relative; /* Needed for floating text positioning */
+  max-width: 600px;
+  background: #222;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  margin: 40px auto;
+  padding: 20px;
+}
+
+#stats {
+  display: flex;
+  justify-content: space-between;
+  background: #111;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+}
+
+.stat {
+  font-weight: bold;
+}
+
+#controls {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(#fecc4c, #ffac33);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ffac33;
+}
+button:active {
+  transform: scale(0.95);
+}
+
+#text {
+  background: #333;
+  border-radius: 8px;
+  padding: 15px;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+#monsterStats {
+  display: none;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #c70d0d;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Floating feedback text */
+.floating-text {
+  position: absolute;
+  font-weight: bold;
+  font-size: 1.2rem;
+  animation: floatUp 1s ease-out forwards;
+  pointer-events: none;
+}
+
+.floating-damage {
+  color: #ff4d4d;
+  text-shadow: 0 0 5px #ff0000;
+}
+
+.floating-heal {
+  color: #4dff4d;
+  text-shadow: 0 0 5px #00ff00;
+}
+
+.floating-gold {
+  color: #ffd700;
+  text-shadow: 0 0 5px #ffcc00;
+}
+
+@keyframes floatUp {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+}
